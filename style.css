@@ -1,0 +1,73 @@
+
+.alt-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  border-radius: 18px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  transition: 0.3s;
+  height: 100%;
+}
+
+.alt-card:hover {
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transform: translateY(-5px);
+}
+
+.alt-img {
+  width: 160px;
+  background: #f8fafc;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alt-img img {
+  max-width: 100%;
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.alt-content {
+  flex: 1;
+}
+
+.alt-category {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6366f1;
+  text-transform: uppercase;
+}
+
+.alt-content h5 {
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.alt-content p {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.alt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.alt-cart-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #0f172a;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+.alt-cart-btn:hover {
+  background: #6366f1;
+}
